@@ -1,0 +1,14 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "system_prompt": {"status": "not-recorded", "prompt": []},
+    "instructions": {"status": "none", "prompt": []},
+    "mcp_servers": [],
+    "declared": {
+      "provider": {"value": "muse", "recorded": "declared"},
+      "model": {"value": "muse-spark-1.3", "recorded": "declared"},
+      "effort": {"value": "low", "recorded": "declared"}
+    },
+    "context": []
+  }
+}
